@@ -104,3 +104,19 @@ def test_intelligence_scoring_constant_values():
     ]
 
     assert engine.status == "intelligence_scored"
+def test_intelligence_scoring_missing_required_column():
+    data = pd.DataFrame({
+        "temperature": [24.5, 25.1, 26.3],
+        "resource_index": [72, 75, 81]
+    })
+
+    engine = CTIEngine()
+
+    try:
+        engine.calculate_intelligence_score(data)
+    except KeyError:
+        pass
+    else:
+        raise AssertionError(
+            "Expected KeyError when a required column is missing"
+        )
