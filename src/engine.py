@@ -108,13 +108,57 @@ class CTIEngine:
             "status": self.status,
         }  
         
-        
     def calculate_intelligence_score(self, data):
         """Calculate prototype C.T.I. intelligence scores."""
 
         scored = data.copy()
 
-        for column in ["temperature", "pressure", "resource_index"]:
+        required_columns = [
+            "temperature",
+            "pressure",
+            "resource_index"
+        ]
+
+        # Check that required columns exist
+        for column in required_columns:
+            if column not in scored.columns:
+                raise KeyError(
+                    f"Missing required column: {column}"
+                )
+
+        # Handle empty input
+        if scored.empty:
+            scored["intelligence_score"] = pd.Series(
+                dtype="float64"
+            )
+            self.status = "intelligence_scored"
+            return scored
+
+        # Validate and clean numerical data
+        for column in required_columns:
+            if not pd.api.types.is_numeric_dtype(scored[column]):
+                raise TypeError(
+                    f"{column} must contain numerical data"
+                )
+
+            # Convert infinite values to missing values
+            scored[column] = scored[column].replace(
+                [float("inf"), float("-inf")],
+                pd.NA
+            )
+
+            # Replace missing values created by infinity
+            # with the median of the valid values
+            if scored[column].isna().any():
+                median = scored[column].median()
+
+                if pd.isna(median):
+                    median = 0
+
+                scored[column] = scored[column].fillna(median)
+
+        # Normalize each intelligence input
+        for column in required_columns:
             minimum = scored[column].min()
             maximum = scored[column].max()
 
@@ -126,6 +170,7 @@ class CTIEngine:
             else:
                 scored[f"{column}_normalized"] = 0.5
 
+        # Calculate weighted intelligence score
         scored["intelligence_score"] = (
             scored["temperature_normalized"] * 0.30
             + scored["pressure_normalized"] * 0.20
@@ -133,14 +178,13 @@ class CTIEngine:
         ) * 100
 
         scored["intelligence_score"] = (
-            scored["intelligence_score"].round(2)
+            scored["intelligence_score"].clip(0, 100).round(2)
         )
 
         self.status = "intelligence_scored"
 
-        return scored   
-        
-    
+        return scored
+
     def classify_intelligence(self, data):
         """Classify C.T.I. intelligence scores."""
 

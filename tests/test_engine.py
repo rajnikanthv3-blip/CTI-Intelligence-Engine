@@ -104,6 +104,25 @@ def test_intelligence_scoring_constant_values():
     ]
 
     assert engine.status == "intelligence_scored"
+
+
+def test_intelligence_scoring_empty_input():
+    data = pd.DataFrame(
+        columns=[
+            "temperature",
+            "pressure",
+            "resource_index"
+        ]
+    )
+
+    engine = CTIEngine()
+
+    scored = engine.calculate_intelligence_score(data)
+
+    assert scored.empty
+    assert "intelligence_score" in scored.columns
+    assert engine.status == "intelligence_scored"
+
 def test_intelligence_scoring_missing_required_column():
     data = pd.DataFrame({
         "temperature": [24.5, 25.1, 26.3],
@@ -120,3 +139,64 @@ def test_intelligence_scoring_missing_required_column():
         raise AssertionError(
             "Expected KeyError when a required column is missing"
         )
+
+def test_intelligence_scoring_invalid_data_type():
+    data = pd.DataFrame({
+        "temperature": [24.5, "unknown", 26.3],
+        "pressure": [101.2, 101.5, 101.1],
+        "resource_index": [72, 75, 81]
+    })
+
+    engine = CTIEngine()
+
+    try:
+        engine.calculate_intelligence_score(data)
+    except (TypeError, ValueError):
+        pass
+    else:
+        raise AssertionError(
+            "Expected TypeError or ValueError for invalid numerical data"
+        )
+
+def test_duplicate_data_detection():
+    data = pd.DataFrame({
+        "temperature": [24.5, 25.1, 25.1],
+        "pressure": [101.2, 101.5, 101.5],
+        "resource_index": [72, 75, 75]
+    })
+
+    engine = CTIEngine()
+
+    report = engine.data_quality_report(data)
+
+    assert report["duplicate_rows"] == 1
+
+def test_intelligence_scoring_extreme_values():
+    data = pd.DataFrame({
+        "temperature": [-1000, 0, 1000],
+        "pressure": [-5000, 0, 5000],
+        "resource_index": [-10000, 0, 10000]
+    })
+
+    engine = CTIEngine()
+
+    scored = engine.calculate_intelligence_score(data)
+
+    assert "intelligence_score" in scored.columns
+    assert scored["intelligence_score"].between(0, 100).all()
+    assert scored["intelligence_score"].notna().all()
+
+def test_intelligence_scoring_infinite_values():
+    data = pd.DataFrame({
+        "temperature": [24.5, float("inf"), 26.3],
+        "pressure": [101.2, 101.5, float("-inf")],
+        "resource_index": [72, 75, 81]
+    })
+
+    engine = CTIEngine()
+
+    scored = engine.calculate_intelligence_score(data)
+
+    assert "intelligence_score" in scored.columns
+    assert scored["intelligence_score"].notna().all()
+    assert scored["intelligence_score"].between(0, 100).all()
