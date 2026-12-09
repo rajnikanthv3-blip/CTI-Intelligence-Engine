@@ -1,0 +1,7 @@
+metric,estimate,ci95_low,ci95_high,unit,n_boot,block_m
+working_score_mean,0.913026,0.837415,0.958662,score,2000,200
+working_score_median,0.96373,0.924025,0.980095,score,2000,200
+working_capture_pct_top5,83.673469,63.155034,96.363636,%,2000,200
+auc_workings_vs_background,0.972013,0.954344,0.9835,AUC,500,500
+score_lift_at_workings,7.739,6.89,8.404,x,500,500
+score_threshold_q95,0.872778,0.834606,0.900328,score,400,1000

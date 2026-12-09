@@ -1,0 +1,10 @@
+metric,comparison,n_pairs,median_difference,wilcoxon_stat,p_value,p_value_holm
+auc_global,RandomForest_vs_LogisticRegression,25,-0.0051,102.0,0.107315,0.107315
+auc_global,RandomForest_vs_SWIR_RATIO_only,25,0.0688,51.0,0.001816,0.003632
+auc_global,RandomForest_vs_Distance_only,25,-0.1245,0.0,0.0,0.0
+auc_local_2km,RandomForest_vs_LogisticRegression,25,0.0756,1.0,0.0,0.0
+auc_local_2km,RandomForest_vs_SWIR_RATIO_only,25,0.1153,0.0,0.0,0.0
+auc_local_2km,RandomForest_vs_Distance_only,25,-0.2966,0.0,0.0,0.0
+capture_pct_top5,RandomForest_vs_LogisticRegression,25,0.0,27.0,0.018782,0.018782
+capture_pct_top5,RandomForest_vs_SWIR_RATIO_only,25,0.86,3.0,0.000139,0.000417
+capture_pct_top5,RandomForest_vs_Distance_only,25,-0.43,0.0,0.000245,0.00049

@@ -1,0 +1,26 @@
+{
+  "engine": "RIE Mineral Detection Engine (prototype)",
+  "timestamp_utc": "2026-12-08T06:51:18.505057+00:00",
+  "source": "precomputed:C:\\RIE\\outputs\\maps\\rie_khetri_satellite_prospectivity.tif",
+  "mineral_label": "Copper-associated alteration (prototype)",
+  "score_threshold_quantile": 0.95,
+  "score_threshold_value": 0.8727777600288391,
+  "min_zone_pixels": 25,
+  "ranking_strategy": "area_x_mean",
+  "total_detections": 20,
+  "confidence_breakdown": {
+    "High": 20,
+    "Medium": 0,
+    "Low": 0
+  },
+  "score_stats": {
+    "valid_pixels": 9555669,
+    "min": 0.0,
+    "max": 1.0,
+    "mean": 0.11853684484958649,
+    "p95": 0.8727777600288391
+  },
+  "crs": "EPSG:32643",
+  "note": "Prototype detection output. Scores indicate model-derived prospectivity based on satellite spectral features; they are not confirmation of a deposit.",
+  "zone_polygon_count": 20
+}

@@ -1,0 +1,20 @@
+{
+  "source": "Sentinel-2 L2A",
+  "grid_resolution_m": 10,
+  "features": [
+    "B02",
+    "B03",
+    "B04",
+    "B08",
+    "B11",
+    "B12",
+    "NDVI",
+    "NDWI",
+    "RED_BLUE_RATIO",
+    "NIR_RED_RATIO",
+    "SWIR_RATIO",
+    "SWIR_ND"
+  ],
+  "reference_band": "B04",
+  "note": "Spectral features for prototype mineral prospectivity modelling. These features are not individually interpreted as deposit indicators."
+}

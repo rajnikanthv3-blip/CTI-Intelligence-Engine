@@ -1,0 +1,5 @@
+dataset,feature_count,crs
+boreholes,133,EPSG:32643
+copper_workings,62,EPSG:32643
+lithology,13,EPSG:32643
+structures,152,EPSG:32643

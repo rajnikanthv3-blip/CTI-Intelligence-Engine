@@ -1,0 +1,18 @@
+project:
+  name: RIE
+  version: "0.1.0"
+  stage: prototype
+
+research:
+  commodity: copper
+  region: Rajasthan
+  objective: mineral_prospectivity
+
+system:
+  coordinate_system: auto
+  analysis_resolution: auto
+
+output:
+  generate_maps: true
+  generate_targets: true
+  generate_reports: true

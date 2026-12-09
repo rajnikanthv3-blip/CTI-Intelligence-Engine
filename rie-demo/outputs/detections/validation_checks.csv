@@ -1,0 +1,35 @@
+passed,name,detail
+True,detections_csv_exists,C:\RIE\outputs\detections\mineral_detections.csv
+True,summary_json_exists,C:\RIE\outputs\detections\detection_summary.json
+True,detections_geojson_exists,C:\RIE\outputs\detections\mineral_detections.geojson
+True,overlay_png_exists,C:\RIE\outputs\detections\detection_overlay.png
+True,prospectivity_map_exists,C:\RIE\outputs\maps\rie_khetri_satellite_prospectivity.tif
+True,required_columns_present,missing=[]
+True,detections_non_empty,count=20
+True,target_ids_unique,unique=True
+True,score_mean_in_0_1,min=0.9381 max=0.9643
+True,score_max_in_0_1,min=0.9994 max=1.0000
+True,score_max_ge_mean,ok
+True,positive_area,min_area_ha=24.5500
+True,coords_in_khetri_region,lat/lon within expected Rajasthan bounds
+True,confidence_labels_valid,['High']
+True,mineral_label_consistent,Copper-associated alteration (prototype)
+True,zone_score_distribution_consistent,"p10 <= median <= p90, spread >= 0, percentiles inside 0-1"
+True,geojson_feature_count_matches,features=40 detections=20 (point+bbox per detection)
+True,geojson_geometry_types_valid,"['Point', 'Polygon']"
+True,zone_polygons_exist,C:\RIE\outputs\detections\mineral_detection_zones.geojson
+True,zone_feature_count_matches,features=20 detections=20
+True,zone_geometry_types_valid,['MultiPolygon']
+True,zone_ids_match_detections,zone_ids=20 detection_ids=20
+True,zone_area_matches_detection,max area difference=0.00% (polygon vs pixel count)
+True,score_map_has_valid_pixels,9555669
+True,score_map_range_0_1,min=0.0000 max=1.0000
+True,score_map_valid_fraction,valid=0.486 (fill/nodata masked)
+True,known_workings_loaded,count=62 crs=EPSG:32643
+True,workings_scorable_fraction,49/62 workings on valid satellite data (13 on masked/no-data pixels)
+True,auc_proxy_above_0_60,auc_proxy=0.9732 (workings vs background)
+True,top5pct_lift_ge_1,lift=16.735
+True,working_score_lift_ge_1,lift=7.702
+True,model_baseline_roc_auc_ge_0_70,roc_auc=0.8593959124615662
+True,model_baseline_precision_ge_0_50,precision=0.9351851851851852
+True,model_baseline_accuracy_ge_0_60,accuracy=0.8211805555555556

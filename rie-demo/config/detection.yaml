@@ -1,0 +1,29 @@
+﻿engine:
+  name: "RIE Mineral Detection Engine"
+  mode: "prototype"
+  region: "Khetri Copper Belt, Rajasthan (demo)"
+  commodity_target: "Copper"
+
+input:
+  feature_stack: "data/features/satellite/khetri_feature_stack.tif"
+  feature_metadata: "data/features/satellite/sentinel2_feature_metadata.json"
+  prospectivity_map: "outputs/maps/rie_khetri_satellite_prospectivity.tif"   # optional precomputed map
+  model_path: "models/baseline/rie_khetri_satellite_rf_spatial_baseline.joblib"
+  training_samples: "data/processed/training_samples/khetri_satellite_training_samples.csv"
+  workings: "data/processed/ngdr/ngdr_copper_workings.gpkg"
+
+output:
+  directory: "outputs/detections"
+  targets_csv: "mineral_detections.csv"
+  targets_geojson: "mineral_detections.geojson"
+  zones_geojson: "mineral_detection_zones.geojson"
+  summary_json: "detection_summary.json"
+  overlay_png: "detection_overlay.png"
+
+detection:
+  score_threshold_quantile: 0.95   # top 5% pixels become candidate zones
+  min_zone_pixels: 25              # drop isolated single-pixel / few-pixel specks
+  max_targets: 20
+  ranking_strategy: "area_x_mean"  # mean_score | area | area_x_mean | sqrt_area_x_mean
+  background_label: "Background / low prospectivity"
+  mineral_label: "Copper-associated alteration (prototype)"

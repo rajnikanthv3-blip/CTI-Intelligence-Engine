@@ -1,0 +1,13 @@
+aoi:
+  name: "Khetri_Copper_Belt"
+  commodity: "copper"
+  country: "India"
+  state: "Rajasthan"
+
+  bbox:
+    min_lon: 75.55
+    min_lat: 27.80
+    max_lon: 76.20
+    max_lat: 28.25
+
+  coordinate_system: "EPSG:4326"

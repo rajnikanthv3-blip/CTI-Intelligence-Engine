@@ -1,0 +1,287 @@
+{
+  "engine": "RIE Mineral Detection Engine - Validation Report",
+  "timestamp_utc": "2026-12-08T06:52:07.579357+00:00",
+  "config": "C:\\RIE\\config\\detection.yaml",
+  "overall_pass": true,
+  "checks_passed": 34,
+  "checks_failed": 0,
+  "checks_total": 34,
+  "checks": [
+    {
+      "passed": true,
+      "name": "detections_csv_exists",
+      "detail": "C:\\RIE\\outputs\\detections\\mineral_detections.csv"
+    },
+    {
+      "passed": true,
+      "name": "summary_json_exists",
+      "detail": "C:\\RIE\\outputs\\detections\\detection_summary.json"
+    },
+    {
+      "passed": true,
+      "name": "detections_geojson_exists",
+      "detail": "C:\\RIE\\outputs\\detections\\mineral_detections.geojson"
+    },
+    {
+      "passed": true,
+      "name": "overlay_png_exists",
+      "detail": "C:\\RIE\\outputs\\detections\\detection_overlay.png"
+    },
+    {
+      "passed": true,
+      "name": "prospectivity_map_exists",
+      "detail": "C:\\RIE\\outputs\\maps\\rie_khetri_satellite_prospectivity.tif"
+    },
+    {
+      "passed": true,
+      "name": "required_columns_present",
+      "detail": "missing=[]"
+    },
+    {
+      "passed": true,
+      "name": "detections_non_empty",
+      "detail": "count=20"
+    },
+    {
+      "passed": true,
+      "name": "target_ids_unique",
+      "detail": "unique=True"
+    },
+    {
+      "passed": true,
+      "name": "score_mean_in_0_1",
+      "detail": "min=0.9381 max=0.9643"
+    },
+    {
+      "passed": true,
+      "name": "score_max_in_0_1",
+      "detail": "min=0.9994 max=1.0000"
+    },
+    {
+      "passed": true,
+      "name": "score_max_ge_mean",
+      "detail": "ok"
+    },
+    {
+      "passed": true,
+      "name": "positive_area",
+      "detail": "min_area_ha=24.5500"
+    },
+    {
+      "passed": true,
+      "name": "coords_in_khetri_region",
+      "detail": "lat/lon within expected Rajasthan bounds"
+    },
+    {
+      "passed": true,
+      "name": "confidence_labels_valid",
+      "detail": "['High']"
+    },
+    {
+      "passed": true,
+      "name": "mineral_label_consistent",
+      "detail": "Copper-associated alteration (prototype)"
+    },
+    {
+      "passed": true,
+      "name": "zone_score_distribution_consistent",
+      "detail": "p10 <= median <= p90, spread >= 0, percentiles inside 0-1"
+    },
+    {
+      "passed": true,
+      "name": "geojson_feature_count_matches",
+      "detail": "features=40 detections=20 (point+bbox per detection)"
+    },
+    {
+      "passed": true,
+      "name": "geojson_geometry_types_valid",
+      "detail": "['Point', 'Polygon']"
+    },
+    {
+      "passed": true,
+      "name": "zone_polygons_exist",
+      "detail": "C:\\RIE\\outputs\\detections\\mineral_detection_zones.geojson"
+    },
+    {
+      "passed": true,
+      "name": "zone_feature_count_matches",
+      "detail": "features=20 detections=20"
+    },
+    {
+      "passed": true,
+      "name": "zone_geometry_types_valid",
+      "detail": "['MultiPolygon']"
+    },
+    {
+      "passed": true,
+      "name": "zone_ids_match_detections",
+      "detail": "zone_ids=20 detection_ids=20"
+    },
+    {
+      "passed": true,
+      "name": "zone_area_matches_detection",
+      "detail": "max area difference=0.00% (polygon vs pixel count)"
+    },
+    {
+      "passed": true,
+      "name": "score_map_has_valid_pixels",
+      "detail": "9555669"
+    },
+    {
+      "passed": true,
+      "name": "score_map_range_0_1",
+      "detail": "min=0.0000 max=1.0000"
+    },
+    {
+      "passed": true,
+      "name": "score_map_valid_fraction",
+      "detail": "valid=0.486 (fill/nodata masked)"
+    },
+    {
+      "passed": true,
+      "name": "known_workings_loaded",
+      "detail": "count=62 crs=EPSG:32643"
+    },
+    {
+      "passed": true,
+      "name": "workings_scorable_fraction",
+      "detail": "49/62 workings on valid satellite data (13 on masked/no-data pixels)"
+    },
+    {
+      "passed": true,
+      "name": "auc_proxy_above_0_60",
+      "detail": "auc_proxy=0.9732 (workings vs background)"
+    },
+    {
+      "passed": true,
+      "name": "top5pct_lift_ge_1",
+      "detail": "lift=16.735"
+    },
+    {
+      "passed": true,
+      "name": "working_score_lift_ge_1",
+      "detail": "lift=7.702"
+    },
+    {
+      "passed": true,
+      "name": "model_baseline_roc_auc_ge_0_70",
+      "detail": "roc_auc=0.8593959124615662"
+    },
+    {
+      "passed": true,
+      "name": "model_baseline_precision_ge_0_50",
+      "detail": "precision=0.9351851851851852"
+    },
+    {
+      "passed": true,
+      "name": "model_baseline_accuracy_ge_0_60",
+      "detail": "accuracy=0.8211805555555556"
+    }
+  ],
+  "score_stats": {
+    "valid_pixels": 9555669,
+    "total_pixels": 19680075,
+    "valid_fraction": 0.4856,
+    "min": 0.0,
+    "max": 1.0,
+    "mean": 0.11853684484958649,
+    "p50": 0.0011111111380159855,
+    "p90": 0.5524787306785583,
+    "p95": 0.8727777600288391,
+    "p99": 0.9795820116996765
+  },
+  "detection_evidence": {
+    "known_workings_count": 62,
+    "scorable_workings_count": 49,
+    "workings_unscorable_no_data": 13,
+    "working_score_samples": 49,
+    "capture_denominator": 49,
+    "working_score_mean": 0.9130264541932515,
+    "working_score_median": 0.9637301564216614,
+    "background_score_mean": 0.11853684484958649,
+    "score_lift_at_workings": 7.702469686550262,
+    "auc_proxy_workings_vs_background": 0.9732469387755102,
+    "capture_curve": {
+      "top_1pct": {
+        "threshold": 0.9795820116996765,
+        "workings_captured_pct": 38.78,
+        "lift_vs_random": 38.776
+      },
+      "top_5pct": {
+        "threshold": 0.8727777600288391,
+        "workings_captured_pct": 83.67,
+        "lift_vs_random": 16.735
+      },
+      "top_10pct": {
+        "threshold": 0.5524787306785583,
+        "workings_captured_pct": 93.88,
+        "lift_vs_random": 9.388
+      },
+      "top_20pct": {
+        "threshold": 0.10687698423862457,
+        "workings_captured_pct": 100.0,
+        "lift_vs_random": 5.0
+      }
+    },
+    "workings_within_2km_of_any_detection": 62,
+    "workings_within_5km_of_any_detection": 62,
+    "mean_nearest_detection_km_from_workings": 0.019336855174381218,
+    "detections_near_known_working_2km": 1,
+    "detections_new_area_gt5km": 17,
+    "detection_distance_method": "minimum distance from zone pixels to workings (per-detection values capped at 6 km)"
+  },
+  "model_baseline_metrics": {
+    "model": "RandomForestClassifier",
+    "dataset": "khetri_satellite_training_samples.csv",
+    "validation": "spatial_25x25_blocks",
+    "train_samples": 1724,
+    "test_samples": 576,
+    "train_positive": 859,
+    "test_positive": 291,
+    "train_background": 865,
+    "test_background": 285,
+    "roc_auc": 0.8593959124615662,
+    "accuracy": 0.8211805555555556,
+    "precision": 0.9351851851851852,
+    "recall": 0.6941580756013745,
+    "f1": 0.796844181459566,
+    "confusion_matrix": [
+      [
+        271,
+        14
+      ],
+      [
+        89,
+        202
+      ]
+    ],
+    "features": [
+      "B02",
+      "B03",
+      "B04",
+      "B08",
+      "B11",
+      "B12",
+      "NDVI",
+      "NDWI",
+      "RED_BLUE_RATIO",
+      "NIR_RED_RATIO",
+      "SWIR_RATIO",
+      "SWIR_ND"
+    ],
+    "random_state": 42
+  },
+  "detections_count": 20,
+  "notes": [
+    "This validates the prototype detection outputs against known copper workings (NGDR) and basic QA checks.",
+    "AUC proxy compares model scores at known-working locations vs random background pixels (not a strict independent discovery test).",
+    "Known workings were used as training/reference evidence in the baseline workflow; use independent field data for true external validation.",
+    "Distances between detected zones and workings use the zone footprint, not centroids; per-detection values are capped at 6 km."
+  ],
+  "outputs": {
+    "report_json": "C:\\RIE\\outputs\\detections\\validation_report.json",
+    "checks_csv": "C:\\RIE\\outputs\\detections\\validation_checks.csv",
+    "evidence_csv": "C:\\RIE\\outputs\\detections\\detection_evidence.csv",
+    "plot_png": "C:\\RIE\\outputs\\detections\\validation_plot.png"
+  }
+}

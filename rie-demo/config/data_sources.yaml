@@ -1,0 +1,74 @@
+project:
+  commodity: copper
+  region: Rajasthan
+
+sources:
+
+  geology:
+    priority: 1
+    required: true
+    type: vector_or_raster
+    purpose: "Regional geological units and lithology"
+    preferred_sources:
+      - "Geological Survey of India"
+      - "National Geoscience Data Repository"
+
+  occurrences:
+    priority: 1
+    required: true
+    type: vector
+    purpose: "Known copper/mineral occurrences and deposits"
+    preferred_sources:
+      - "Geological Survey of India"
+      - "National Geoscience Data Repository"
+
+  geochemistry:
+    priority: 1
+    required: false
+    type: vector_or_table
+    purpose: "Element concentrations and geochemical anomalies"
+    preferred_sources:
+      - "GSI"
+      - "NGDR"
+
+  geophysics:
+    priority: 1
+    required: false
+    type: raster
+    purpose: "Magnetic, gravity and related geophysical evidence"
+    preferred_sources:
+      - "GSI"
+      - "NGDR"
+
+  lineaments:
+    priority: 2
+    required: false
+    type: vector_or_raster
+    purpose: "Structural lineaments and faults"
+    preferred_sources:
+      - "Bhuvan"
+
+  satellite:
+    priority: 2
+    required: true
+    type: raster
+    purpose: "Multispectral Earth observation features"
+    preferred_sources:
+      - "Copernicus Data Space"
+      - "Bhoonidhi"
+
+  elevation:
+    priority: 2
+    required: true
+    type: raster
+    purpose: "Elevation, slope and terrain derivatives"
+    preferred_sources:
+      - "Open elevation dataset"
+
+  geomorphology:
+    priority: 3
+    required: false
+    type: vector_or_raster
+    purpose: "Geomorphological evidence"
+    preferred_sources:
+      - "Bhuvan"

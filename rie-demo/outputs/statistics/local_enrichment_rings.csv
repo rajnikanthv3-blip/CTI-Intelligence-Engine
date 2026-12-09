@@ -1,0 +1,5 @@
+ring_km,n_background,background_mean,background_median,background_p95,working_mean,working_minus_background,enrichment_ratio,paired_auc_working_vs_ring,permutation_p_working_higher
+0.1-0.3,37,0.620495,0.791839,0.991419,0.913026,0.292531,1.471,0.765,0.001
+0.3-0.5,30,0.651214,0.884953,0.994429,0.913026,0.261813,1.402,0.7327,0.001
+0.5-1,94,0.522673,0.626968,0.99312,0.913026,0.390353,1.747,0.7905,0.001
+1-2,306,0.38101,0.167994,0.984507,0.913026,0.532016,2.396,0.8691,0.001

@@ -1,0 +1,12 @@
+catalogs:
+
+  copernicus_stac:
+    provider: "Copernicus Data Space"
+    type: "STAC"
+    endpoint: "https://stac.dataspace.copernicus.eu/v1/"
+    collection: "sentinel-2-l2a"
+
+  bhoonidhi:
+    provider: "ISRO NRSC Bhoonidhi"
+    type: "STAC"
+    endpoint: "https://bhoonidhi-api.nrsc.gov.in/data/search"

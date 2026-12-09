@@ -1,0 +1,457 @@
+{
+  "engine": "RIE Robustness & Held-out Validation",
+  "timestamp_utc": "2026-12-08T13:53:20.869422+00:00",
+  "config": "C:\\RIE\\config\\detection.yaml",
+  "data_coverage": {
+    "total_pixels": 19680075,
+    "valid_pixels": 9555669,
+    "fill_or_nodata_pixels": 10124406,
+    "valid_fraction": 0.4856,
+    "known_workings_total": 62,
+    "known_workings_scorable": 49,
+    "known_workings_excluded_no_data": 13,
+    "note": "All-zero Sentinel-2 fill pixels are masked as nodata; workings that fall on fill are excluded from scoring."
+  },
+  "holdout": {
+    "folds": [
+      {
+        "fold": 0,
+        "n_train_pos": 1076,
+        "n_train_total": 2226,
+        "n_test_workings": 8,
+        "n_test_pos": 74,
+        "threshold": 0.857028,
+        "background_mean": 0.141116,
+        "working_score_mean": 0.780895,
+        "working_score_median": 0.867909,
+        "working_capture_pct": 62.5,
+        "working_lift": 5.534,
+        "pos_score_mean": 0.780443,
+        "pos_capture_pct": 48.65,
+        "pos_lift": 5.53,
+        "auc_workings_vs_background": 0.9345,
+        "auc_pos_vs_background": 0.9352
+      },
+      {
+        "fold": 1,
+        "n_train_pos": 795,
+        "n_train_total": 1945,
+        "n_test_workings": 8,
+        "n_test_pos": 289,
+        "threshold": 0.867082,
+        "background_mean": 0.149945,
+        "working_score_mean": 0.890959,
+        "working_score_median": 0.884605,
+        "working_capture_pct": 62.5,
+        "working_lift": 5.942,
+        "pos_score_mean": 0.896925,
+        "pos_capture_pct": 70.24,
+        "pos_lift": 5.982,
+        "auc_workings_vs_background": 0.9605,
+        "auc_pos_vs_background": 0.9655
+      },
+      {
+        "fold": 2,
+        "n_train_pos": 987,
+        "n_train_total": 2137,
+        "n_test_workings": 21,
+        "n_test_pos": 162,
+        "threshold": 0.862916,
+        "background_mean": 0.146204,
+        "working_score_mean": 0.927469,
+        "working_score_median": 0.958094,
+        "working_capture_pct": 80.95,
+        "working_lift": 6.344,
+        "pos_score_mean": 0.80197,
+        "pos_capture_pct": 54.32,
+        "pos_lift": 5.485,
+        "auc_workings_vs_background": 0.9742,
+        "auc_pos_vs_background": 0.9407
+      },
+      {
+        "fold": 3,
+        "n_train_pos": 675,
+        "n_train_total": 1825,
+        "n_test_workings": 10,
+        "n_test_pos": 439,
+        "threshold": 0.861086,
+        "background_mean": 0.125208,
+        "working_score_mean": 0.874605,
+        "working_score_median": 0.907237,
+        "working_capture_pct": 60.0,
+        "working_lift": 6.985,
+        "pos_score_mean": 0.641673,
+        "pos_capture_pct": 38.5,
+        "pos_lift": 5.125,
+        "auc_workings_vs_background": 0.9591,
+        "auc_pos_vs_background": 0.9102
+      },
+      {
+        "fold": 4,
+        "n_train_pos": 964,
+        "n_train_total": 2114,
+        "n_test_workings": 2,
+        "n_test_pos": 186,
+        "threshold": 0.89071,
+        "background_mean": 0.148571,
+        "working_score_mean": 0.890129,
+        "working_score_median": 0.890129,
+        "working_capture_pct": 50.0,
+        "working_lift": 5.991,
+        "pos_score_mean": 0.32571,
+        "pos_capture_pct": 6.45,
+        "pos_lift": 2.192,
+        "auc_workings_vs_background": 0.9527,
+        "auc_pos_vs_background": 0.8285
+      }
+    ],
+    "baseline": {
+      "threshold": 0.883751,
+      "background_mean": 0.144347,
+      "working_score_mean": 0.954382,
+      "working_capture_pct": 95.92,
+      "working_lift": 6.612,
+      "auc_workings_vs_background": 0.9818
+    },
+    "pooled": {
+      "n_workings": 49,
+      "working_score_mean": 0.885265,
+      "working_score_median": 0.918354,
+      "auc_workings_vs_background": 0.9607,
+      "auc_pos_vs_background": 0.9135,
+      "working_capture_pct_mean": 63.19,
+      "working_capture_pct_min": 50.0,
+      "working_capture_pct_max": 80.95
+    },
+    "folds_defined": 5,
+    "n_workings": 49,
+    "n_positive_samples": 1150,
+    "buffer_m": 150
+  },
+  "sensitivity": {
+    "rows": [
+      {
+        "quantile": 0.9,
+        "min_zone_pixels": 4,
+        "threshold": 0.552479,
+        "n_detections": 20,
+        "total_area_ha": 7572.48,
+        "median_area_ha": 35.51,
+        "max_area_ha": 5951.47,
+        "mean_score": 0.8298,
+        "workings_captured_pct": 93.88,
+        "new_area_gt5km": 19,
+        "mask_iou_vs_baseline": 0.5,
+        "baseline_matched_pct": 30.0,
+        "config_matched_pct": 30.0
+      },
+      {
+        "quantile": 0.9,
+        "min_zone_pixels": 25,
+        "threshold": 0.552479,
+        "n_detections": 20,
+        "total_area_ha": 7572.48,
+        "median_area_ha": 35.51,
+        "max_area_ha": 5951.47,
+        "mean_score": 0.8298,
+        "workings_captured_pct": 93.88,
+        "new_area_gt5km": 19,
+        "mask_iou_vs_baseline": 0.5,
+        "baseline_matched_pct": 30.0,
+        "config_matched_pct": 30.0
+      },
+      {
+        "quantile": 0.95,
+        "min_zone_pixels": 4,
+        "threshold": 0.872778,
+        "n_detections": 20,
+        "total_area_ha": 3068.3,
+        "median_area_ha": 49.99,
+        "max_area_ha": 1619.31,
+        "mean_score": 0.9467,
+        "workings_captured_pct": 83.67,
+        "new_area_gt5km": 20,
+        "mask_iou_vs_baseline": 1.0,
+        "baseline_matched_pct": 100.0,
+        "config_matched_pct": 100.0
+      },
+      {
+        "quantile": 0.95,
+        "min_zone_pixels": 25,
+        "threshold": 0.872778,
+        "n_detections": 20,
+        "total_area_ha": 3068.3,
+        "median_area_ha": 49.99,
+        "max_area_ha": 1619.31,
+        "mean_score": 0.9467,
+        "workings_captured_pct": 83.67,
+        "new_area_gt5km": 20,
+        "mask_iou_vs_baseline": 1.0,
+        "baseline_matched_pct": 100.0,
+        "config_matched_pct": 100.0
+      },
+      {
+        "quantile": 0.99,
+        "min_zone_pixels": 4,
+        "threshold": 0.979582,
+        "n_detections": 20,
+        "total_area_ha": 147.55,
+        "median_area_ha": 6.755,
+        "max_area_ha": 16.14,
+        "mean_score": 0.9893,
+        "workings_captured_pct": 38.78,
+        "new_area_gt5km": 12,
+        "mask_iou_vs_baseline": 0.2,
+        "baseline_matched_pct": 25.0,
+        "config_matched_pct": 10.0
+      },
+      {
+        "quantile": 0.99,
+        "min_zone_pixels": 25,
+        "threshold": 0.979582,
+        "n_detections": 20,
+        "total_area_ha": 147.55,
+        "median_area_ha": 6.755,
+        "max_area_ha": 16.14,
+        "mean_score": 0.9893,
+        "workings_captured_pct": 38.78,
+        "new_area_gt5km": 12,
+        "mask_iou_vs_baseline": 0.2,
+        "baseline_matched_pct": 25.0,
+        "config_matched_pct": 10.0
+      }
+    ],
+    "baseline_threshold": 0.8727777600288391
+  },
+  "ranking_diagnostic": [
+    {
+      "strategy": "mean_score",
+      "n_zones": 20,
+      "total_area_ha": 1.8,
+      "median_area_ha": 0.07,
+      "min_area_ha": 0.04,
+      "max_area_ha": 0.19,
+      "mean_score": 0.988,
+      "known_workings_inside_pct": 0.0
+    },
+    {
+      "strategy": "area",
+      "n_zones": 20,
+      "total_area_ha": 3068.3,
+      "median_area_ha": 49.99,
+      "min_area_ha": 24.55,
+      "max_area_ha": 1619.31,
+      "mean_score": 0.9467,
+      "known_workings_inside_pct": 77.6
+    },
+    {
+      "strategy": "area_x_mean",
+      "n_zones": 20,
+      "total_area_ha": 3068.3,
+      "median_area_ha": 49.99,
+      "min_area_ha": 24.55,
+      "max_area_ha": 1619.31,
+      "mean_score": 0.9467,
+      "known_workings_inside_pct": 77.6
+    },
+    {
+      "strategy": "sqrt_area_x_mean",
+      "n_zones": 20,
+      "total_area_ha": 3068.3,
+      "median_area_ha": 49.99,
+      "min_area_ha": 24.55,
+      "max_area_ha": 1619.31,
+      "mean_score": 0.9467,
+      "known_workings_inside_pct": 77.6
+    }
+  ],
+  "grid_preview": {
+    "cell_size_m": 500.0,
+    "threshold": 0.697,
+    "n_targets": 7,
+    "area_per_target_ha": 25.0,
+    "mean_score": 0.935,
+    "known_workings_inside_pct": 0.0
+  },
+  "applicability_domain": {
+    "detections": [
+      {
+        "target_id": "RIE-DET-01",
+        "features_in_domain": 12,
+        "domain_pct": 100.0,
+        "min_percentile": 0.277,
+        "max_percentile": 0.781,
+        "domain_flag": "inside"
+      },
+      {
+        "target_id": "RIE-DET-02",
+        "features_in_domain": 10,
+        "domain_pct": 83.3,
+        "min_percentile": 0.028,
+        "max_percentile": 0.997,
+        "domain_flag": "inside"
+      },
+      {
+        "target_id": "RIE-DET-03",
+        "features_in_domain": 12,
+        "domain_pct": 100.0,
+        "min_percentile": 0.187,
+        "max_percentile": 0.852,
+        "domain_flag": "inside"
+      },
+      {
+        "target_id": "RIE-DET-04",
+        "features_in_domain": 12,
+        "domain_pct": 100.0,
+        "min_percentile": 0.143,
+        "max_percentile": 0.833,
+        "domain_flag": "inside"
+      },
+      {
+        "target_id": "RIE-DET-05",
+        "features_in_domain": 12,
+        "domain_pct": 100.0,
+        "min_percentile": 0.285,
+        "max_percentile": 0.791,
+        "domain_flag": "inside"
+      },
+      {
+        "target_id": "RIE-DET-06",
+        "features_in_domain": 11,
+        "domain_pct": 91.7,
+        "min_percentile": 0.041,
+        "max_percentile": 0.998,
+        "domain_flag": "inside"
+      },
+      {
+        "target_id": "RIE-DET-07",
+        "features_in_domain": 11,
+        "domain_pct": 91.7,
+        "min_percentile": 0.095,
+        "max_percentile": 1.0,
+        "domain_flag": "inside"
+      },
+      {
+        "target_id": "RIE-DET-08",
+        "features_in_domain": 12,
+        "domain_pct": 100.0,
+        "min_percentile": 0.34,
+        "max_percentile": 0.821,
+        "domain_flag": "inside"
+      },
+      {
+        "target_id": "RIE-DET-09",
+        "features_in_domain": 12,
+        "domain_pct": 100.0,
+        "min_percentile": 0.326,
+        "max_percentile": 0.959,
+        "domain_flag": "inside"
+      },
+      {
+        "target_id": "RIE-DET-10",
+        "features_in_domain": 12,
+        "domain_pct": 100.0,
+        "min_percentile": 0.209,
+        "max_percentile": 0.908,
+        "domain_flag": "inside"
+      },
+      {
+        "target_id": "RIE-DET-11",
+        "features_in_domain": 12,
+        "domain_pct": 100.0,
+        "min_percentile": 0.406,
+        "max_percentile": 0.853,
+        "domain_flag": "inside"
+      },
+      {
+        "target_id": "RIE-DET-12",
+        "features_in_domain": 12,
+        "domain_pct": 100.0,
+        "min_percentile": 0.26,
+        "max_percentile": 0.827,
+        "domain_flag": "inside"
+      },
+      {
+        "target_id": "RIE-DET-13",
+        "features_in_domain": 12,
+        "domain_pct": 100.0,
+        "min_percentile": 0.215,
+        "max_percentile": 0.836,
+        "domain_flag": "inside"
+      },
+      {
+        "target_id": "RIE-DET-14",
+        "features_in_domain": 12,
+        "domain_pct": 100.0,
+        "min_percentile": 0.328,
+        "max_percentile": 0.703,
+        "domain_flag": "inside"
+      },
+      {
+        "target_id": "RIE-DET-15",
+        "features_in_domain": 12,
+        "domain_pct": 100.0,
+        "min_percentile": 0.097,
+        "max_percentile": 0.921,
+        "domain_flag": "inside"
+      },
+      {
+        "target_id": "RIE-DET-16",
+        "features_in_domain": 12,
+        "domain_pct": 100.0,
+        "min_percentile": 0.292,
+        "max_percentile": 0.8,
+        "domain_flag": "inside"
+      },
+      {
+        "target_id": "RIE-DET-17",
+        "features_in_domain": 12,
+        "domain_pct": 100.0,
+        "min_percentile": 0.217,
+        "max_percentile": 0.75,
+        "domain_flag": "inside"
+      },
+      {
+        "target_id": "RIE-DET-18",
+        "features_in_domain": 12,
+        "domain_pct": 100.0,
+        "min_percentile": 0.356,
+        "max_percentile": 0.916,
+        "domain_flag": "inside"
+      },
+      {
+        "target_id": "RIE-DET-19",
+        "features_in_domain": 12,
+        "domain_pct": 100.0,
+        "min_percentile": 0.263,
+        "max_percentile": 0.78,
+        "domain_flag": "inside"
+      },
+      {
+        "target_id": "RIE-DET-20",
+        "features_in_domain": 12,
+        "domain_pct": 100.0,
+        "min_percentile": 0.305,
+        "max_percentile": 0.759,
+        "domain_flag": "inside"
+      }
+    ],
+    "top5_area_in_domain_pct": 99.7,
+    "domain_rule": "at least 10 of 12 features inside the training 1st-99th percentile"
+  },
+  "limitations": [
+    "All labelled positives sit in a single ~1 km2 cluster around the known workings; spatial leakage cannot be fully removed.",
+    "The leave-workings-out result is an upper bound on out-of-area generalisation, not a blind-area test.",
+    "Known workings are reference evidence, not independent field discovery.",
+    "All known workings occupy one compact cluster, so global AUC/lift is spatially confounded; see outputs/statistics for the distance-only baseline and local annulus test.",
+    "The current default ranks zones by area x mean score with a 25-pixel minimum; mean-score ranking (kept in the diagnostic) favours isolated specks."
+  ],
+  "outputs": {
+    "report_json": "C:\\RIE\\outputs\\robustness\\robustness_report.json",
+    "holdout_csv": "C:\\RIE\\outputs\\robustness\\holdout_folds.csv",
+    "sensitivity_csv": "C:\\RIE\\outputs\\robustness\\sensitivity.csv",
+    "ranking_csv": "C:\\RIE\\outputs\\robustness\\ranking_strategies.csv",
+    "applicability_csv": "C:\\RIE\\outputs\\robustness\\applicability_domain.csv",
+    "plot_png": "C:\\RIE\\outputs\\robustness\\robustness_plot.png"
+  }
+}

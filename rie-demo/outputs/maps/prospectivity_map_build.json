@@ -1,0 +1,26 @@
+{
+  "output": "C:\\RIE\\outputs\\maps\\rie_khetri_satellite_prospectivity.tif",
+  "model": "C:\\RIE\\models\\baseline\\rie_khetri_satellite_rf_spatial_baseline.joblib",
+  "stack": "C:\\RIE\\data\\features\\satellite\\khetri_feature_stack.tif",
+  "features": [
+    "B02",
+    "B03",
+    "B04",
+    "B08",
+    "B11",
+    "B12",
+    "NDVI",
+    "NDWI",
+    "RED_BLUE_RATIO",
+    "NIR_RED_RATIO",
+    "SWIR_RATIO",
+    "SWIR_ND"
+  ],
+  "width": 5583,
+  "height": 3525,
+  "valid_pixels": 9555669,
+  "fill_pixels": 10124406,
+  "valid_fraction": 0.4856,
+  "nodata": -9999.0,
+  "crs": "EPSG:32643"
+}

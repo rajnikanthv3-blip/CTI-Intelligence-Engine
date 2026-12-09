@@ -1,0 +1,1652 @@
+{
+  "type": "FeatureCollection",
+  "name": "rie_mineral_detections",
+  "crs": {
+    "type": "name",
+    "properties": {
+      "name": "EPSG:4326"
+    }
+  },
+  "features": [
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          75.771027,
+          28.058411
+        ]
+      },
+      "properties": {
+        "target_id": "RIE-DET-01",
+        "mineral_label": "Copper-associated alteration (prototype)",
+        "confidence": "High",
+        "score_mean": 0.947762,
+        "score_max": 1.0,
+        "score_median": 0.952193,
+        "score_std": 0.034079,
+        "score_p10": 0.896784,
+        "score_p90": 0.989611,
+        "pixel_count": 161931,
+        "area_ha": 1619.31,
+        "centroid_lat": 28.058411,
+        "centroid_lon": 75.771027,
+        "bbox_min_lon": 75.698681,
+        "bbox_min_lat": 28.010426,
+        "bbox_max_lon": 75.823327,
+        "bbox_max_lat": 28.098399,
+        "status": "Priority detection",
+        "geometry_type": "centroid"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              75.698681,
+              28.010426
+            ],
+            [
+              75.823327,
+              28.010426
+            ],
+            [
+              75.823327,
+              28.098399
+            ],
+            [
+              75.698681,
+              28.098399
+            ],
+            [
+              75.698681,
+              28.010426
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "target_id": "RIE-DET-01",
+        "mineral_label": "Copper-associated alteration (prototype)",
+        "confidence": "High",
+        "score_mean": 0.947762,
+        "score_max": 1.0,
+        "score_median": 0.952193,
+        "score_std": 0.034079,
+        "score_p10": 0.896784,
+        "score_p90": 0.989611,
+        "pixel_count": 161931,
+        "area_ha": 1619.31,
+        "centroid_lat": 28.058411,
+        "centroid_lon": 75.771027,
+        "bbox_min_lon": 75.698681,
+        "bbox_min_lat": 28.010426,
+        "bbox_max_lon": 75.823327,
+        "bbox_max_lat": 28.098399,
+        "status": "Priority detection",
+        "geometry_type": "bbox"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          75.779886,
+          27.952436
+        ]
+      },
+      "properties": {
+        "target_id": "RIE-DET-02",
+        "mineral_label": "Copper-associated alteration (prototype)",
+        "confidence": "High",
+        "score_mean": 0.94234,
+        "score_max": 1.0,
+        "score_median": 0.946204,
+        "score_std": 0.035489,
+        "score_p10": 0.889399,
+        "score_p90": 0.987766,
+        "pixel_count": 22722,
+        "area_ha": 227.22,
+        "centroid_lat": 27.952436,
+        "centroid_lon": 75.779886,
+        "bbox_min_lon": 75.767815,
+        "bbox_min_lat": 27.934882,
+        "bbox_max_lon": 75.790229,
+        "bbox_max_lat": 27.970392,
+        "status": "Priority detection",
+        "geometry_type": "centroid"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              75.767815,
+              27.934882
+            ],
+            [
+              75.790229,
+              27.934882
+            ],
+            [
+              75.790229,
+              27.970392
+            ],
+            [
+              75.767815,
+              27.970392
+            ],
+            [
+              75.767815,
+              27.934882
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "target_id": "RIE-DET-02",
+        "mineral_label": "Copper-associated alteration (prototype)",
+        "confidence": "High",
+        "score_mean": 0.94234,
+        "score_max": 1.0,
+        "score_median": 0.946204,
+        "score_std": 0.035489,
+        "score_p10": 0.889399,
+        "score_p90": 0.987766,
+        "pixel_count": 22722,
+        "area_ha": 227.22,
+        "centroid_lat": 27.952436,
+        "centroid_lon": 75.779886,
+        "bbox_min_lon": 75.767815,
+        "bbox_min_lat": 27.934882,
+        "bbox_max_lon": 75.790229,
+        "bbox_max_lat": 27.970392,
+        "status": "Priority detection",
+        "geometry_type": "bbox"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          75.784905,
+          28.030931
+        ]
+      },
+      "properties": {
+        "target_id": "RIE-DET-03",
+        "mineral_label": "Copper-associated alteration (prototype)",
+        "confidence": "High",
+        "score_mean": 0.942554,
+        "score_max": 1.0,
+        "score_median": 0.945628,
+        "score_std": 0.034139,
+        "score_p10": 0.892603,
+        "score_p90": 0.986444,
+        "pixel_count": 17410,
+        "area_ha": 174.1,
+        "centroid_lat": 28.030931,
+        "centroid_lon": 75.784905,
+        "bbox_min_lon": 75.772161,
+        "bbox_min_lat": 28.017145,
+        "bbox_max_lon": 75.800942,
+        "bbox_max_lat": 28.044207,
+        "status": "Priority detection",
+        "geometry_type": "centroid"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              75.772161,
+              28.017145
+            ],
+            [
+              75.800942,
+              28.017145
+            ],
+            [
+              75.800942,
+              28.044207
+            ],
+            [
+              75.772161,
+              28.044207
+            ],
+            [
+              75.772161,
+              28.017145
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "target_id": "RIE-DET-03",
+        "mineral_label": "Copper-associated alteration (prototype)",
+        "confidence": "High",
+        "score_mean": 0.942554,
+        "score_max": 1.0,
+        "score_median": 0.945628,
+        "score_std": 0.034139,
+        "score_p10": 0.892603,
+        "score_p90": 0.986444,
+        "pixel_count": 17410,
+        "area_ha": 174.1,
+        "centroid_lat": 28.030931,
+        "centroid_lon": 75.784905,
+        "bbox_min_lon": 75.772161,
+        "bbox_min_lat": 28.017145,
+        "bbox_max_lon": 75.800942,
+        "bbox_max_lat": 28.044207,
+        "status": "Priority detection",
+        "geometry_type": "bbox"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          75.554556,
+          28.130623
+        ]
+      },
+      "properties": {
+        "target_id": "RIE-DET-04",
+        "mineral_label": "Copper-associated alteration (prototype)",
+        "confidence": "High",
+        "score_mean": 0.964305,
+        "score_max": 1.0,
+        "score_median": 0.973575,
+        "score_std": 0.029895,
+        "score_p10": 0.916929,
+        "score_p90": 0.993944,
+        "pixel_count": 15357,
+        "area_ha": 153.57,
+        "centroid_lat": 28.130623,
+        "centroid_lon": 75.554556,
+        "bbox_min_lon": 75.549312,
+        "bbox_min_lat": 28.120422,
+        "bbox_max_lon": 75.56234,
+        "bbox_max_lat": 28.13916,
+        "status": "Priority detection",
+        "geometry_type": "centroid"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              75.549312,
+              28.120422
+            ],
+            [
+              75.56234,
+              28.120422
+            ],
+            [
+              75.56234,
+              28.13916
+            ],
+            [
+              75.549312,
+              28.13916
+            ],
+            [
+              75.549312,
+              28.120422
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "target_id": "RIE-DET-04",
+        "mineral_label": "Copper-associated alteration (prototype)",
+        "confidence": "High",
+        "score_mean": 0.964305,
+        "score_max": 1.0,
+        "score_median": 0.973575,
+        "score_std": 0.029895,
+        "score_p10": 0.916929,
+        "score_p90": 0.993944,
+        "pixel_count": 15357,
+        "area_ha": 153.57,
+        "centroid_lat": 28.130623,
+        "centroid_lon": 75.554556,
+        "bbox_min_lon": 75.549312,
+        "bbox_min_lat": 28.120422,
+        "bbox_max_lon": 75.56234,
+        "bbox_max_lat": 28.13916,
+        "status": "Priority detection",
+        "geometry_type": "bbox"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          75.784085,
+          27.981385
+        ]
+      },
+      "properties": {
+        "target_id": "RIE-DET-05",
+        "mineral_label": "Copper-associated alteration (prototype)",
+        "confidence": "High",
+        "score_mean": 0.946741,
+        "score_max": 1.0,
+        "score_median": 0.952631,
+        "score_std": 0.035158,
+        "score_p10": 0.893038,
+        "score_p90": 0.989746,
+        "pixel_count": 13741,
+        "area_ha": 137.41,
+        "centroid_lat": 27.981385,
+        "centroid_lon": 75.784085,
+        "bbox_min_lon": 75.775078,
+        "bbox_min_lat": 27.969898,
+        "bbox_max_lon": 75.791615,
+        "bbox_max_lat": 27.993099,
+        "status": "Priority detection",
+        "geometry_type": "centroid"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              75.775078,
+              27.969898
+            ],
+            [
+              75.791615,
+              27.969898
+            ],
+            [
+              75.791615,
+              27.993099
+            ],
+            [
+              75.775078,
+              27.993099
+            ],
+            [
+              75.775078,
+              27.969898
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "target_id": "RIE-DET-05",
+        "mineral_label": "Copper-associated alteration (prototype)",
+        "confidence": "High",
+        "score_mean": 0.946741,
+        "score_max": 1.0,
+        "score_median": 0.952631,
+        "score_std": 0.035158,
+        "score_p10": 0.893038,
+        "score_p90": 0.989746,
+        "pixel_count": 13741,
+        "area_ha": 137.41,
+        "centroid_lat": 27.981385,
+        "centroid_lon": 75.784085,
+        "bbox_min_lon": 75.775078,
+        "bbox_min_lat": 27.969898,
+        "bbox_max_lon": 75.791615,
+        "bbox_max_lat": 27.993099,
+        "status": "Priority detection",
+        "geometry_type": "bbox"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          75.767718,
+          28.005298
+        ]
+      },
+      "properties": {
+        "target_id": "RIE-DET-06",
+        "mineral_label": "Copper-associated alteration (prototype)",
+        "confidence": "High",
+        "score_mean": 0.947668,
+        "score_max": 1.0,
+        "score_median": 0.95322,
+        "score_std": 0.034223,
+        "score_p10": 0.896085,
+        "score_p90": 0.989139,
+        "pixel_count": 12582,
+        "area_ha": 125.82,
+        "centroid_lat": 28.005298,
+        "centroid_lon": 75.767718,
+        "bbox_min_lon": 75.756521,
+        "bbox_min_lat": 27.991562,
+        "bbox_max_lon": 75.775954,
+        "bbox_max_lat": 28.021547,
+        "status": "Priority detection",
+        "geometry_type": "centroid"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              75.756521,
+              27.991562
+            ],
+            [
+              75.775954,
+              27.991562
+            ],
+            [
+              75.775954,
+              28.021547
+            ],
+            [
+              75.756521,
+              28.021547
+            ],
+            [
+              75.756521,
+              27.991562
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "target_id": "RIE-DET-06",
+        "mineral_label": "Copper-associated alteration (prototype)",
+        "confidence": "High",
+        "score_mean": 0.947668,
+        "score_max": 1.0,
+        "score_median": 0.95322,
+        "score_std": 0.034223,
+        "score_p10": 0.896085,
+        "score_p90": 0.989139,
+        "pixel_count": 12582,
+        "area_ha": 125.82,
+        "centroid_lat": 28.005298,
+        "centroid_lon": 75.767718,
+        "bbox_min_lon": 75.756521,
+        "bbox_min_lat": 27.991562,
+        "bbox_max_lon": 75.775954,
+        "bbox_max_lat": 28.021547,
+        "status": "Priority detection",
+        "geometry_type": "bbox"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          75.79923,
+          28.01444
+        ]
+      },
+      "properties": {
+        "target_id": "RIE-DET-07",
+        "mineral_label": "Copper-associated alteration (prototype)",
+        "confidence": "High",
+        "score_mean": 0.955562,
+        "score_max": 1.0,
+        "score_median": 0.964384,
+        "score_std": 0.033534,
+        "score_p10": 0.902037,
+        "score_p90": 0.991944,
+        "pixel_count": 11784,
+        "area_ha": 117.84,
+        "centroid_lat": 28.01444,
+        "centroid_lon": 75.79923,
+        "bbox_min_lon": 75.792061,
+        "bbox_min_lat": 27.998345,
+        "bbox_max_lon": 75.805087,
+        "bbox_max_lat": 28.026943,
+        "status": "Priority detection",
+        "geometry_type": "centroid"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              75.792061,
+              27.998345
+            ],
+            [
+              75.805087,
+              27.998345
+            ],
+            [
+              75.805087,
+              28.026943
+            ],
+            [
+              75.792061,
+              28.026943
+            ],
+            [
+              75.792061,
+              27.998345
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "target_id": "RIE-DET-07",
+        "mineral_label": "Copper-associated alteration (prototype)",
+        "confidence": "High",
+        "score_mean": 0.955562,
+        "score_max": 1.0,
+        "score_median": 0.964384,
+        "score_std": 0.033534,
+        "score_p10": 0.902037,
+        "score_p90": 0.991944,
+        "pixel_count": 11784,
+        "area_ha": 117.84,
+        "centroid_lat": 28.01444,
+        "centroid_lon": 75.79923,
+        "bbox_min_lon": 75.792061,
+        "bbox_min_lat": 27.998345,
+        "bbox_max_lon": 75.805087,
+        "bbox_max_lat": 28.026943,
+        "status": "Priority detection",
+        "geometry_type": "bbox"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          75.743482,
+          27.945449
+        ]
+      },
+      "properties": {
+        "target_id": "RIE-DET-08",
+        "mineral_label": "Copper-associated alteration (prototype)",
+        "confidence": "High",
+        "score_mean": 0.945682,
+        "score_max": 1.0,
+        "score_median": 0.950581,
+        "score_std": 0.033231,
+        "score_p10": 0.895277,
+        "score_p90": 0.986217,
+        "pixel_count": 6870,
+        "area_ha": 68.7,
+        "centroid_lat": 27.945449,
+        "centroid_lon": 75.743482,
+        "bbox_min_lon": 75.733997,
+        "bbox_min_lat": 27.939161,
+        "bbox_max_lon": 75.751354,
+        "bbox_max_lat": 27.950538,
+        "status": "Priority detection",
+        "geometry_type": "centroid"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              75.733997,
+              27.939161
+            ],
+            [
+              75.751354,
+              27.939161
+            ],
+            [
+              75.751354,
+              27.950538
+            ],
+            [
+              75.733997,
+              27.950538
+            ],
+            [
+              75.733997,
+              27.939161
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "target_id": "RIE-DET-08",
+        "mineral_label": "Copper-associated alteration (prototype)",
+        "confidence": "High",
+        "score_mean": 0.945682,
+        "score_max": 1.0,
+        "score_median": 0.950581,
+        "score_std": 0.033231,
+        "score_p10": 0.895277,
+        "score_p90": 0.986217,
+        "pixel_count": 6870,
+        "area_ha": 68.7,
+        "centroid_lat": 27.945449,
+        "centroid_lon": 75.743482,
+        "bbox_min_lon": 75.733997,
+        "bbox_min_lat": 27.939161,
+        "bbox_max_lon": 75.751354,
+        "bbox_max_lat": 27.950538,
+        "status": "Priority detection",
+        "geometry_type": "bbox"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          75.728403,
+          27.955255
+        ]
+      },
+      "properties": {
+        "target_id": "RIE-DET-09",
+        "mineral_label": "Copper-associated alteration (prototype)",
+        "confidence": "High",
+        "score_mean": 0.941521,
+        "score_max": 1.0,
+        "score_median": 0.944996,
+        "score_std": 0.033549,
+        "score_p10": 0.891737,
+        "score_p90": 0.984738,
+        "pixel_count": 5493,
+        "area_ha": 54.93,
+        "centroid_lat": 27.955255,
+        "centroid_lon": 75.728403,
+        "bbox_min_lon": 75.719515,
+        "bbox_min_lat": 27.947086,
+        "bbox_max_lon": 75.738107,
+        "bbox_max_lat": 27.960724,
+        "status": "Priority detection",
+        "geometry_type": "centroid"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              75.719515,
+              27.947086
+            ],
+            [
+              75.738107,
+              27.947086
+            ],
+            [
+              75.738107,
+              27.960724
+            ],
+            [
+              75.719515,
+              27.960724
+            ],
+            [
+              75.719515,
+              27.947086
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "target_id": "RIE-DET-09",
+        "mineral_label": "Copper-associated alteration (prototype)",
+        "confidence": "High",
+        "score_mean": 0.941521,
+        "score_max": 1.0,
+        "score_median": 0.944996,
+        "score_std": 0.033549,
+        "score_p10": 0.891737,
+        "score_p90": 0.984738,
+        "pixel_count": 5493,
+        "area_ha": 54.93,
+        "centroid_lat": 27.955255,
+        "centroid_lon": 75.728403,
+        "bbox_min_lon": 75.719515,
+        "bbox_min_lat": 27.947086,
+        "bbox_max_lon": 75.738107,
+        "bbox_max_lat": 27.960724,
+        "status": "Priority detection",
+        "geometry_type": "bbox"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          75.728384,
+          28.04882
+        ]
+      },
+      "properties": {
+        "target_id": "RIE-DET-10",
+        "mineral_label": "Copper-associated alteration (prototype)",
+        "confidence": "High",
+        "score_mean": 0.948961,
+        "score_max": 1.0,
+        "score_median": 0.954325,
+        "score_std": 0.0325,
+        "score_p10": 0.898416,
+        "score_p90": 0.98767,
+        "pixel_count": 5114,
+        "area_ha": 51.14,
+        "centroid_lat": 28.04882,
+        "centroid_lon": 75.728384,
+        "bbox_min_lon": 75.71768,
+        "bbox_min_lat": 28.03853,
+        "bbox_max_lon": 75.737854,
+        "bbox_max_lat": 28.058043,
+        "status": "Priority detection",
+        "geometry_type": "centroid"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              75.71768,
+              28.03853
+            ],
+            [
+              75.737854,
+              28.03853
+            ],
+            [
+              75.737854,
+              28.058043
+            ],
+            [
+              75.71768,
+              28.058043
+            ],
+            [
+              75.71768,
+              28.03853
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "target_id": "RIE-DET-10",
+        "mineral_label": "Copper-associated alteration (prototype)",
+        "confidence": "High",
+        "score_mean": 0.948961,
+        "score_max": 1.0,
+        "score_median": 0.954325,
+        "score_std": 0.0325,
+        "score_p10": 0.898416,
+        "score_p90": 0.98767,
+        "pixel_count": 5114,
+        "area_ha": 51.14,
+        "centroid_lat": 28.04882,
+        "centroid_lon": 75.728384,
+        "bbox_min_lon": 75.71768,
+        "bbox_min_lat": 28.03853,
+        "bbox_max_lon": 75.737854,
+        "bbox_max_lat": 28.058043,
+        "status": "Priority detection",
+        "geometry_type": "bbox"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          75.793076,
+          28.042639
+        ]
+      },
+      "properties": {
+        "target_id": "RIE-DET-11",
+        "mineral_label": "Copper-associated alteration (prototype)",
+        "confidence": "High",
+        "score_mean": 0.950583,
+        "score_max": 1.0,
+        "score_median": 0.958128,
+        "score_std": 0.034219,
+        "score_p10": 0.897679,
+        "score_p90": 0.990472,
+        "pixel_count": 4884,
+        "area_ha": 48.84,
+        "centroid_lat": 28.042639,
+        "centroid_lon": 75.793076,
+        "bbox_min_lon": 75.787056,
+        "bbox_min_lat": 28.037281,
+        "bbox_max_lon": 75.79966,
+        "bbox_max_lat": 28.04963,
+        "status": "Priority detection",
+        "geometry_type": "centroid"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              75.787056,
+              28.037281
+            ],
+            [
+              75.79966,
+              28.037281
+            ],
+            [
+              75.79966,
+              28.04963
+            ],
+            [
+              75.787056,
+              28.04963
+            ],
+            [
+              75.787056,
+              28.037281
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "target_id": "RIE-DET-11",
+        "mineral_label": "Copper-associated alteration (prototype)",
+        "confidence": "High",
+        "score_mean": 0.950583,
+        "score_max": 1.0,
+        "score_median": 0.958128,
+        "score_std": 0.034219,
+        "score_p10": 0.897679,
+        "score_p90": 0.990472,
+        "pixel_count": 4884,
+        "area_ha": 48.84,
+        "centroid_lat": 28.042639,
+        "centroid_lon": 75.793076,
+        "bbox_min_lon": 75.787056,
+        "bbox_min_lat": 28.037281,
+        "bbox_max_lon": 75.79966,
+        "bbox_max_lat": 28.04963,
+        "status": "Priority detection",
+        "geometry_type": "bbox"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          75.770386,
+          28.025336
+        ]
+      },
+      "properties": {
+        "target_id": "RIE-DET-12",
+        "mineral_label": "Copper-associated alteration (prototype)",
+        "confidence": "High",
+        "score_mean": 0.938074,
+        "score_max": 0.999444,
+        "score_median": 0.93996,
+        "score_std": 0.033533,
+        "score_p10": 0.890278,
+        "score_p90": 0.982335,
+        "pixel_count": 4713,
+        "area_ha": 47.13,
+        "centroid_lat": 28.025336,
+        "centroid_lon": 75.770386,
+        "bbox_min_lon": 75.761395,
+        "bbox_min_lat": 28.019441,
+        "bbox_max_lon": 75.778164,
+        "bbox_max_lat": 28.031811,
+        "status": "Priority detection",
+        "geometry_type": "centroid"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              75.761395,
+              28.019441
+            ],
+            [
+              75.778164,
+              28.019441
+            ],
+            [
+              75.778164,
+              28.031811
+            ],
+            [
+              75.761395,
+              28.031811
+            ],
+            [
+              75.761395,
+              28.019441
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "target_id": "RIE-DET-12",
+        "mineral_label": "Copper-associated alteration (prototype)",
+        "confidence": "High",
+        "score_mean": 0.938074,
+        "score_max": 0.999444,
+        "score_median": 0.93996,
+        "score_std": 0.033533,
+        "score_p10": 0.890278,
+        "score_p90": 0.982335,
+        "pixel_count": 4713,
+        "area_ha": 47.13,
+        "centroid_lat": 28.025336,
+        "centroid_lon": 75.770386,
+        "bbox_min_lon": 75.761395,
+        "bbox_min_lat": 28.019441,
+        "bbox_max_lon": 75.778164,
+        "bbox_max_lat": 28.031811,
+        "status": "Priority detection",
+        "geometry_type": "bbox"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          75.714824,
+          27.947772
+        ]
+      },
+      "properties": {
+        "target_id": "RIE-DET-13",
+        "mineral_label": "Copper-associated alteration (prototype)",
+        "confidence": "High",
+        "score_mean": 0.948013,
+        "score_max": 1.0,
+        "score_median": 0.954473,
+        "score_std": 0.034685,
+        "score_p10": 0.894273,
+        "score_p90": 0.989339,
+        "pixel_count": 4536,
+        "area_ha": 45.36,
+        "centroid_lat": 27.947772,
+        "centroid_lon": 75.714824,
+        "bbox_min_lon": 75.704455,
+        "bbox_min_lat": 27.944725,
+        "bbox_max_lon": 75.723815,
+        "bbox_max_lat": 27.951956,
+        "status": "Priority detection",
+        "geometry_type": "centroid"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              75.704455,
+              27.944725
+            ],
+            [
+              75.723815,
+              27.944725
+            ],
+            [
+              75.723815,
+              27.951956
+            ],
+            [
+              75.704455,
+              27.951956
+            ],
+            [
+              75.704455,
+              27.944725
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "target_id": "RIE-DET-13",
+        "mineral_label": "Copper-associated alteration (prototype)",
+        "confidence": "High",
+        "score_mean": 0.948013,
+        "score_max": 1.0,
+        "score_median": 0.954473,
+        "score_std": 0.034685,
+        "score_p10": 0.894273,
+        "score_p90": 0.989339,
+        "pixel_count": 4536,
+        "area_ha": 45.36,
+        "centroid_lat": 27.947772,
+        "centroid_lon": 75.714824,
+        "bbox_min_lon": 75.704455,
+        "bbox_min_lat": 27.944725,
+        "bbox_max_lon": 75.723815,
+        "bbox_max_lat": 27.951956,
+        "status": "Priority detection",
+        "geometry_type": "bbox"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          75.782958,
+          28.047203
+        ]
+      },
+      "properties": {
+        "target_id": "RIE-DET-14",
+        "mineral_label": "Copper-associated alteration (prototype)",
+        "confidence": "High",
+        "score_mean": 0.948055,
+        "score_max": 1.0,
+        "score_median": 0.951907,
+        "score_std": 0.032229,
+        "score_p10": 0.901021,
+        "score_p90": 0.987349,
+        "pixel_count": 3904,
+        "area_ha": 39.04,
+        "centroid_lat": 28.047203,
+        "centroid_lon": 75.782958,
+        "bbox_min_lon": 75.777537,
+        "bbox_min_lat": 28.04349,
+        "bbox_max_lon": 75.787461,
+        "bbox_max_lat": 28.051128,
+        "status": "Priority detection",
+        "geometry_type": "centroid"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              75.777537,
+              28.04349
+            ],
+            [
+              75.787461,
+              28.04349
+            ],
+            [
+              75.787461,
+              28.051128
+            ],
+            [
+              75.777537,
+              28.051128
+            ],
+            [
+              75.777537,
+              28.04349
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "target_id": "RIE-DET-14",
+        "mineral_label": "Copper-associated alteration (prototype)",
+        "confidence": "High",
+        "score_mean": 0.948055,
+        "score_max": 1.0,
+        "score_median": 0.951907,
+        "score_std": 0.032229,
+        "score_p10": 0.901021,
+        "score_p90": 0.987349,
+        "pixel_count": 3904,
+        "area_ha": 39.04,
+        "centroid_lat": 28.047203,
+        "centroid_lon": 75.782958,
+        "bbox_min_lon": 75.777537,
+        "bbox_min_lat": 28.04349,
+        "bbox_max_lon": 75.787461,
+        "bbox_max_lat": 28.051128,
+        "status": "Priority detection",
+        "geometry_type": "bbox"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          75.753867,
+          27.974057
+        ]
+      },
+      "properties": {
+        "target_id": "RIE-DET-15",
+        "mineral_label": "Copper-associated alteration (prototype)",
+        "confidence": "High",
+        "score_mean": 0.943738,
+        "score_max": 1.0,
+        "score_median": 0.949286,
+        "score_std": 0.034166,
+        "score_p10": 0.89249,
+        "score_p90": 0.986028,
+        "pixel_count": 2889,
+        "area_ha": 28.89,
+        "centroid_lat": 27.974057,
+        "centroid_lon": 75.753867,
+        "bbox_min_lon": 75.748644,
+        "bbox_min_lat": 27.970172,
+        "bbox_max_lon": 75.758967,
+        "bbox_max_lat": 27.977901,
+        "status": "Priority detection",
+        "geometry_type": "centroid"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              75.748644,
+              27.970172
+            ],
+            [
+              75.758967,
+              27.970172
+            ],
+            [
+              75.758967,
+              27.977901
+            ],
+            [
+              75.748644,
+              27.977901
+            ],
+            [
+              75.748644,
+              27.970172
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "target_id": "RIE-DET-15",
+        "mineral_label": "Copper-associated alteration (prototype)",
+        "confidence": "High",
+        "score_mean": 0.943738,
+        "score_max": 1.0,
+        "score_median": 0.949286,
+        "score_std": 0.034166,
+        "score_p10": 0.89249,
+        "score_p90": 0.986028,
+        "pixel_count": 2889,
+        "area_ha": 28.89,
+        "centroid_lat": 27.974057,
+        "centroid_lon": 75.753867,
+        "bbox_min_lon": 75.748644,
+        "bbox_min_lat": 27.970172,
+        "bbox_max_lon": 75.758967,
+        "bbox_max_lat": 27.977901,
+        "status": "Priority detection",
+        "geometry_type": "bbox"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          75.556843,
+          28.039686
+        ]
+      },
+      "properties": {
+        "target_id": "RIE-DET-16",
+        "mineral_label": "Copper-associated alteration (prototype)",
+        "confidence": "High",
+        "score_mean": 0.944739,
+        "score_max": 1.0,
+        "score_median": 0.949372,
+        "score_std": 0.033442,
+        "score_p10": 0.894897,
+        "score_p90": 0.985559,
+        "pixel_count": 2880,
+        "area_ha": 28.8,
+        "centroid_lat": 28.039686,
+        "centroid_lon": 75.556843,
+        "bbox_min_lon": 75.552344,
+        "bbox_min_lat": 28.036477,
+        "bbox_max_lon": 75.561028,
+        "bbox_max_lat": 28.043553,
+        "status": "Priority detection",
+        "geometry_type": "centroid"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              75.552344,
+              28.036477
+            ],
+            [
+              75.561028,
+              28.036477
+            ],
+            [
+              75.561028,
+              28.043553
+            ],
+            [
+              75.552344,
+              28.043553
+            ],
+            [
+              75.552344,
+              28.036477
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "target_id": "RIE-DET-16",
+        "mineral_label": "Copper-associated alteration (prototype)",
+        "confidence": "High",
+        "score_mean": 0.944739,
+        "score_max": 1.0,
+        "score_median": 0.949372,
+        "score_std": 0.033442,
+        "score_p10": 0.894897,
+        "score_p90": 0.985559,
+        "pixel_count": 2880,
+        "area_ha": 28.8,
+        "centroid_lat": 28.039686,
+        "centroid_lon": 75.556843,
+        "bbox_min_lon": 75.552344,
+        "bbox_min_lat": 28.036477,
+        "bbox_max_lon": 75.561028,
+        "bbox_max_lat": 28.043553,
+        "status": "Priority detection",
+        "geometry_type": "bbox"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          75.70896,
+          27.938136
+        ]
+      },
+      "properties": {
+        "target_id": "RIE-DET-17",
+        "mineral_label": "Copper-associated alteration (prototype)",
+        "confidence": "High",
+        "score_mean": 0.947287,
+        "score_max": 1.0,
+        "score_median": 0.952296,
+        "score_std": 0.033067,
+        "score_p10": 0.898195,
+        "score_p90": 0.988468,
+        "pixel_count": 2536,
+        "area_ha": 25.36,
+        "centroid_lat": 27.938136,
+        "centroid_lon": 75.70896,
+        "bbox_min_lon": 75.704393,
+        "bbox_min_lat": 27.935295,
+        "bbox_max_lon": 75.714498,
+        "bbox_max_lat": 27.941756,
+        "status": "Priority detection",
+        "geometry_type": "centroid"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              75.704393,
+              27.935295
+            ],
+            [
+              75.714498,
+              27.935295
+            ],
+            [
+              75.714498,
+              27.941756
+            ],
+            [
+              75.704393,
+              27.941756
+            ],
+            [
+              75.704393,
+              27.935295
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "target_id": "RIE-DET-17",
+        "mineral_label": "Copper-associated alteration (prototype)",
+        "confidence": "High",
+        "score_mean": 0.947287,
+        "score_max": 1.0,
+        "score_median": 0.952296,
+        "score_std": 0.033067,
+        "score_p10": 0.898195,
+        "score_p90": 0.988468,
+        "pixel_count": 2536,
+        "area_ha": 25.36,
+        "centroid_lat": 27.938136,
+        "centroid_lon": 75.70896,
+        "bbox_min_lon": 75.704393,
+        "bbox_min_lat": 27.935295,
+        "bbox_max_lon": 75.714498,
+        "bbox_max_lat": 27.941756,
+        "status": "Priority detection",
+        "geometry_type": "bbox"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          75.724018,
+          27.937593
+        ]
+      },
+      "properties": {
+        "target_id": "RIE-DET-18",
+        "mineral_label": "Copper-associated alteration (prototype)",
+        "confidence": "High",
+        "score_mean": 0.94504,
+        "score_max": 1.0,
+        "score_median": 0.949501,
+        "score_std": 0.03476,
+        "score_p10": 0.893456,
+        "score_p90": 0.988684,
+        "pixel_count": 2513,
+        "area_ha": 25.13,
+        "centroid_lat": 27.937593,
+        "centroid_lon": 75.724018,
+        "bbox_min_lon": 75.718826,
+        "bbox_min_lat": 27.935221,
+        "bbox_max_lon": 75.728521,
+        "bbox_max_lat": 27.94123,
+        "status": "Priority detection",
+        "geometry_type": "centroid"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              75.718826,
+              27.935221
+            ],
+            [
+              75.728521,
+              27.935221
+            ],
+            [
+              75.728521,
+              27.94123
+            ],
+            [
+              75.718826,
+              27.94123
+            ],
+            [
+              75.718826,
+              27.935221
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "target_id": "RIE-DET-18",
+        "mineral_label": "Copper-associated alteration (prototype)",
+        "confidence": "High",
+        "score_mean": 0.94504,
+        "score_max": 1.0,
+        "score_median": 0.949501,
+        "score_std": 0.03476,
+        "score_p10": 0.893456,
+        "score_p90": 0.988684,
+        "pixel_count": 2513,
+        "area_ha": 25.13,
+        "centroid_lat": 27.937593,
+        "centroid_lon": 75.724018,
+        "bbox_min_lon": 75.718826,
+        "bbox_min_lat": 27.935221,
+        "bbox_max_lon": 75.728521,
+        "bbox_max_lat": 27.94123,
+        "status": "Priority detection",
+        "geometry_type": "bbox"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          75.760884,
+          27.968616
+        ]
+      },
+      "properties": {
+        "target_id": "RIE-DET-19",
+        "mineral_label": "Copper-associated alteration (prototype)",
+        "confidence": "High",
+        "score_mean": 0.942805,
+        "score_max": 1.0,
+        "score_median": 0.94471,
+        "score_std": 0.03456,
+        "score_p10": 0.892757,
+        "score_p90": 0.986825,
+        "pixel_count": 2516,
+        "area_ha": 25.16,
+        "centroid_lat": 27.968616,
+        "centroid_lon": 75.760884,
+        "bbox_min_lon": 75.757454,
+        "bbox_min_lat": 27.965085,
+        "bbox_max_lon": 75.764621,
+        "bbox_max_lat": 27.972256,
+        "status": "Priority detection",
+        "geometry_type": "centroid"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              75.757454,
+              27.965085
+            ],
+            [
+              75.764621,
+              27.965085
+            ],
+            [
+              75.764621,
+              27.972256
+            ],
+            [
+              75.757454,
+              27.972256
+            ],
+            [
+              75.757454,
+              27.965085
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "target_id": "RIE-DET-19",
+        "mineral_label": "Copper-associated alteration (prototype)",
+        "confidence": "High",
+        "score_mean": 0.942805,
+        "score_max": 1.0,
+        "score_median": 0.94471,
+        "score_std": 0.03456,
+        "score_p10": 0.892757,
+        "score_p90": 0.986825,
+        "pixel_count": 2516,
+        "area_ha": 25.16,
+        "centroid_lat": 27.968616,
+        "centroid_lon": 75.760884,
+        "bbox_min_lon": 75.757454,
+        "bbox_min_lat": 27.965085,
+        "bbox_max_lon": 75.764621,
+        "bbox_max_lat": 27.972256,
+        "status": "Priority detection",
+        "geometry_type": "bbox"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          75.693164,
+          27.999
+        ]
+      },
+      "properties": {
+        "target_id": "RIE-DET-20",
+        "mineral_label": "Copper-associated alteration (prototype)",
+        "confidence": "High",
+        "score_mean": 0.942202,
+        "score_max": 1.0,
+        "score_median": 0.943575,
+        "score_std": 0.033171,
+        "score_p10": 0.89521,
+        "score_p90": 0.985894,
+        "pixel_count": 2455,
+        "area_ha": 24.55,
+        "centroid_lat": 27.999,
+        "centroid_lon": 75.693164,
+        "bbox_min_lon": 75.687897,
+        "bbox_min_lat": 27.994592,
+        "bbox_max_lon": 75.698825,
+        "bbox_max_lat": 28.001868,
+        "status": "Priority detection",
+        "geometry_type": "centroid"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              75.687897,
+              27.994592
+            ],
+            [
+              75.698825,
+              27.994592
+            ],
+            [
+              75.698825,
+              28.001868
+            ],
+            [
+              75.687897,
+              28.001868
+            ],
+            [
+              75.687897,
+              27.994592
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "target_id": "RIE-DET-20",
+        "mineral_label": "Copper-associated alteration (prototype)",
+        "confidence": "High",
+        "score_mean": 0.942202,
+        "score_max": 1.0,
+        "score_median": 0.943575,
+        "score_std": 0.033171,
+        "score_p10": 0.89521,
+        "score_p90": 0.985894,
+        "pixel_count": 2455,
+        "area_ha": 24.55,
+        "centroid_lat": 27.999,
+        "centroid_lon": 75.693164,
+        "bbox_min_lon": 75.687897,
+        "bbox_min_lat": 27.994592,
+        "bbox_max_lon": 75.698825,
+        "bbox_max_lat": 28.001868,
+        "status": "Priority detection",
+        "geometry_type": "bbox"
+      }
+    }
+  ]
+}
